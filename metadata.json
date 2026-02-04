@@ -1,0 +1,7 @@
+{
+  "name": "Copy of R&R Wellness & Health - Katia Rancol Borrero",
+  "description": "Sitio web profesional de servicios de salud y bienestar para la NP Katia Rancol Borrero, especializado en terapia IV, control de peso y atención primaria.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
